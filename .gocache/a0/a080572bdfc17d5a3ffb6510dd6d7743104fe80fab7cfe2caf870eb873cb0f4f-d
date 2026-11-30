@@ -1,0 +1,2 @@
+./upsert_visibility_index.go
+./selfcheck_test.go
